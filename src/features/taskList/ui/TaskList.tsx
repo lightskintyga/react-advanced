@@ -30,14 +30,7 @@ export const TaskList = ({ initialTasks }: { initialTasks: Task[] }) => {
       <ul className={styles.list}>
         {tasks.map((task) => (
           <li key={task.id} className={styles.item}>
-            <TaskCard task={task} />
-            <button
-              type="button"
-              className={styles.removeButton}
-              onClick={() => removeTask(task.id)}
-            >
-              Удалить
-            </button>
+            <TaskCard task={task} onRemove={removeTask} />
           </li>
         ))}
       </ul>
