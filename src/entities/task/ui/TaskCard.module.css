@@ -32,3 +32,12 @@
 .statusPending {
   color: #d97706;
 }
+
+.removeButton {
+  padding: 0 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: none;
+  color: #c00;
+  cursor: pointer;
+}
