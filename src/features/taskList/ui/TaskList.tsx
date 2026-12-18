@@ -1,4 +1,4 @@
-import { TaskCard, type Task } from 'entities/task'
+import { TaskCard } from 'entities/task'
 import { FilterButton } from 'shared/ui/FilterButton'
 import { useTasks } from '../model/useTasks'
 import type { Filter } from '../model/useTasks'
@@ -10,8 +10,12 @@ const FILTERS: { value: Filter; label: string }[] = [
   { value: 'incomplete', label: 'В работе' },
 ]
 
-export const TaskList = ({ initialTasks }: { initialTasks: Task[] }) => {
-  const { tasks, filter, setFilter, removeTask } = useTasks(initialTasks)
+export const TaskList = () => {
+  const { tasks, filter, setFilter, removeTask, isLoading, isError } =
+    useTasks()
+
+  if (isLoading) return <p className={styles.empty}>Загрузка...</p>
+  if (isError) return <p className={styles.empty}>Ошибка загрузки задач</p>
 
   return (
     <section className={styles.taskList}>
