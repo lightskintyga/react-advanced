@@ -1,10 +1,10 @@
-import type { ReactNode } from 'react'
-import styles from './FilterButton.module.css'
+import type { ReactNode } from 'react';
+import styles from './FilterButton.module.css';
 
 interface FilterButtonProps {
-  active: boolean
-  children: ReactNode
-  onClick: () => void
+  active: boolean;
+  children: ReactNode;
+  onClick: () => void;
 }
 
 export const FilterButton = ({
@@ -20,4 +20,4 @@ export const FilterButton = ({
   >
     {children}
   </button>
-)
+);

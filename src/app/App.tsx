@@ -1,7 +1,7 @@
-import { TaskPage } from 'pages/tasks'
+import { RegistrationPage } from 'pages/registration';
 
 function App() {
-  return <TaskPage />
+  return <RegistrationPage />;
 }
 
-export default App
+export default App;

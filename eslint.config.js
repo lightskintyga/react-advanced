@@ -1,10 +1,10 @@
-import js from '@eslint/js'
-import tseslint from 'typescript-eslint'
-import reactHooks from 'eslint-plugin-react-hooks'
-import boundaries from 'eslint-plugin-boundaries'
-import prettier from 'eslint-config-prettier'
+import js from '@eslint/js';
+import tseslint from 'typescript-eslint';
+import reactHooks from 'eslint-plugin-react-hooks';
+import boundaries from 'eslint-plugin-boundaries';
+import prettier from 'eslint-config-prettier';
 
-const LAYERS = ['app', 'pages', 'widgets', 'features', 'entities', 'shared']
+const LAYERS = ['app', 'pages', 'widgets', 'features', 'entities', 'shared'];
 
 const policies = LAYERS.map((layer, index) => ({
   from: { element: { type: layer } },
@@ -15,7 +15,7 @@ const policies = LAYERS.map((layer, index) => ({
       },
     },
   },
-}))
+}));
 
 export default tseslint.config(
   { ignores: ['dist', 'node_modules'] },
@@ -48,4 +48,4 @@ export default tseslint.config(
     },
   },
   prettier
-)
+);
