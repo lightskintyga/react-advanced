@@ -1,10 +1,10 @@
-import { memo } from 'react'
-import type { Task } from '../model/types'
-import styles from './TaskCard.module.css'
+import { memo } from 'react';
+import type { Task } from '../model/types';
+import styles from './TaskCard.module.css';
 
 interface TaskCardProps {
-  task: Task
-  onRemove: (id: number) => void
+  task: Task;
+  onRemove: (id: number) => void;
 }
 
 export const TaskCard = memo(function TaskCard({
@@ -33,5 +33,5 @@ export const TaskCard = memo(function TaskCard({
         Удалить
       </button>
     </article>
-  )
-})
+  );
+});

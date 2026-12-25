@@ -1,7 +1,7 @@
-import { baseApi } from 'shared/api'
-import type { Task } from '../model/types'
+import { baseApi } from 'shared/api';
+import type { Task } from '../model/types';
 
-type TasksResponse = Task[] | { todos: Task[] }
+type TasksResponse = Task[] | { todos: Task[] };
 
 export const tasksApi = baseApi.injectEndpoints({
   endpoints: (build) => ({
@@ -12,6 +12,6 @@ export const tasksApi = baseApi.injectEndpoints({
       providesTags: ['Tasks'],
     }),
   }),
-})
+});
 
-export const { useGetTasksQuery } = tasksApi
+export const { useGetTasksQuery } = tasksApi;

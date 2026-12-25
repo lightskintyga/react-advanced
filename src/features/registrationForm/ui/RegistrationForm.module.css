@@ -1,0 +1,52 @@
+.form {
+  display: grid;
+  gap: 12px;
+}
+
+.requiredNote {
+  margin: 0;
+  color: #555;
+  font-size: 13px;
+}
+
+.submit {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 12px;
+  border: 1px solid #0b57d0;
+  border-radius: 6px;
+  background: #0b57d0;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 0.15s,
+    border-color 0.15s;
+}
+
+.submit:hover:not(:disabled) {
+  border-color: #0a4bb5;
+  background: #0a4bb5;
+}
+
+.submit:disabled {
+  opacity: 0.7;
+}
+
+.status {
+  display: flex;
+  gap: 4px;
+  margin: 0;
+  padding: 8px;
+  background: #e6f4ea;
+  color: #0d652d;
+  font-size: 14px;
+}
+
+.statusIcon {
+  flex: 0 0 auto;
+  margin-top: 2px;
+}
