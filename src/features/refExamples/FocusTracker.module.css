@@ -1,0 +1,45 @@
+.container {
+  display: grid;
+  gap: 12px;
+}
+
+.field {
+  display: grid;
+  gap: 4px;
+}
+
+.label {
+  font-weight: 500;
+}
+
+.input {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.input:hover {
+  border-color: #b9a3f5;
+}
+
+.input:focus {
+  border-color: #7c3aed;
+  outline: 2px solid rgb(124 58 237 / 20%);
+}
+
+.button {
+  justify-self: start;
+  padding: 8px 16px;
+  border: 1px solid #7c3aed;
+  border-radius: 8px;
+  background: #fff;
+  color: #7c3aed;
+  font: inherit;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.button:hover {
+  background: #f3efff;
+}

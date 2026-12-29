@@ -1,0 +1,24 @@
+.container {
+  display: grid;
+  gap: 8px;
+}
+
+.label {
+  font-weight: 500;
+}
+
+.input {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.input:hover {
+  border-color: #b9a3f5;
+}
+
+.input:focus {
+  border-color: #7c3aed;
+  outline: 2px solid rgb(124 58 237 / 20%);
+}
