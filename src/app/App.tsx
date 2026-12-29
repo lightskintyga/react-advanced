@@ -1,7 +1,7 @@
-import { TaskPage } from 'pages/tasks'
+import { RefExamplesPage } from 'pages/refExamples'
 
 function App() {
-  return <TaskPage />
+  return <RefExamplesPage />
 }
 
 export default App

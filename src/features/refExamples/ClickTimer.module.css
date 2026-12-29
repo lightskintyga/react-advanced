@@ -1,0 +1,14 @@
+.button {
+  padding: 8px 16px;
+  border: 1px solid #7c3aed;
+  border-radius: 8px;
+  background: #7c3aed;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.button:hover {
+  background: #6d28d9;
+}
